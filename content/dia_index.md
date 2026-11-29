@@ -37,3 +37,5 @@ tomos_github_document_id: 0ce8a8ed-2937-4c25-bdfa-0eaa6836ca2d
 - [261125_さらば](https://shiroe-rei.github.io/shiroe-shobou/dia_1125/)
 - [261126_脱依存](https://shiroe-rei.github.io/shiroe-shobou/dia_1126/)
 - [261127_やる気](https://shiroe-rei.github.io/shiroe-shobou/dia_1127/)
+- [261128_いいなあ](https://shiroe-rei.github.io/shiroe-shobou/dia_1128/)
+- [261129_見事に集中](https://shiroe-rei.github.io/shiroe-shobou/dia_1129/)
