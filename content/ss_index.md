@@ -29,6 +29,7 @@ tomos_github_document_id: 85a9903e-c6bb-47e4-bf60-67ba7ee81560
 - [返り討ち](https://shiroe-rei.github.io/shiroe-shobou/nov_1104/)
 - [可愛いモフ](https://shiroe-rei.github.io/shiroe-shobou/nov_nove/)
 - [カプセルの中身](https://shiroe-rei.github.io/shiroe-shobou/%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB%E3%81%AE%E4%B8%AD%E8%BA%AB/)
+- [カプリ博士はご機嫌ななめ](https://shiroe-rei.github.io/shiroe-shobou/nov_1202/)
 - [考えない男](https://shiroe-rei.github.io/shiroe-shobou/nov_1129/)
 
 ### き
