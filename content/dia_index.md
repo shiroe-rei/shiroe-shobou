@@ -11,6 +11,8 @@ tomos_github_document_id: 0ce8a8ed-2937-4c25-bdfa-0eaa6836ca2d
 
 ### 2026 年
 ---
+#### 11月
+---
 
 - [261103_ 仕切り直し](https://shiroe-rei.github.io/shiroe-shobou/dia_1103/)
 - [261104_楽しい休日](https://shiroe-rei.github.io/shiroe-shobou/dia_1104/)
@@ -39,3 +41,12 @@ tomos_github_document_id: 0ce8a8ed-2937-4c25-bdfa-0eaa6836ca2d
 - [261127_やる気](https://shiroe-rei.github.io/shiroe-shobou/dia_1127/)
 - [261128_いいなあ](https://shiroe-rei.github.io/shiroe-shobou/dia_1128/)
 - [261129_見事に集中](https://shiroe-rei.github.io/shiroe-shobou/dia_1129/)
+- [261130_ひと段落](https://shiroe-rei.github.io/shiroe-shobou/dia_1130/)
+
+#### 12月
+---
+- [261201_12月](https://shiroe-rei.github.io/shiroe-shobou/dia_1201/)
+- [261202_ドライブ](https://shiroe-rei.github.io/shiroe-shobou/dia_1202/)
+- [261203_図書館](https://shiroe-rei.github.io/shiroe-shobou/dia_1203/)
+- [261204_奮闘](https://shiroe-rei.github.io/shiroe-shobou/dia_1204/)
+- [261205_回帰](https://shiroe-rei.github.io/shiroe-shobou/dia_1205/)
