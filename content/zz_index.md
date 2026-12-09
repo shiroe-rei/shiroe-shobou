@@ -15,6 +15,10 @@ tomos_github_document_id: c2961714-80b5-4d01-94d9-a8348e0a1b9e
 - [11月に読んだ本](https://shiroe-rei.github.io/shiroe-shobou/zz_1129/)
 
 
+### 映画
+---
+- [VIVANT(ネタバレあり)](https://shiroe-rei.github.io/shiroe-shobou/zz_vivant/)
+
 
 
 
