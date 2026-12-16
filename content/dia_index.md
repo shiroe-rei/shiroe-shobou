@@ -52,7 +52,7 @@ tomos_github_document_id: 0ce8a8ed-2937-4c25-bdfa-0eaa6836ca2d
 - [261205_回帰](https://shiroe-rei.github.io/shiroe-shobou/dia_1205/)
 - [261206_復活](https://shiroe-rei.github.io/shiroe-shobou/dia_1206/)
 - [261207_生きてたんかワレェ！](https://shiroe-rei.github.io/shiroe-shobou/dia_1207/)
-- [261208_復活](https://shiroe-rei.github.io/shiroe-shobou/dia_1208/)
+- [261208_限界](https://shiroe-rei.github.io/shiroe-shobou/dia_1208/)
 - [261209_見てきた](https://shiroe-rei.github.io/shiroe-shobou/dia_1209/)
 - [261210_来年に向けて](https://shiroe-rei.github.io/shiroe-shobou/dia_1210/)
 - [261211_できた](https://shiroe-rei.github.io/shiroe-shobou/dia_1211/)
