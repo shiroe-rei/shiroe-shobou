@@ -24,7 +24,8 @@ tomos_github_document_id: c2961714-80b5-4d01-94d9-a8348e0a1b9e
 
 ### 音楽
 ---
-
+- [クリぼっちのためのプレイリスト](https://shiroe-rei.github.io/shiroe-shobou/zz_1225/)
+  
 
 
 
