@@ -15,6 +15,8 @@ tomos_github_document_id: 85a9903e-c6bb-47e4-bf60-67ba7ee81560
 #### あ
 ---
 - [赤ちゃんとサンタクロース](https://shiroe-rei.github.io/shiroe-shobou/nov_1217/)
+- [江戸時代のサンタクロース](https://shiroe-rei.github.io/shiroe-shobou/nov_1223/)
+  
 #### お
 ---
 - [美味しい罠](https://shiroe-rei.github.io/shiroe-shobou/nov_1122/)
@@ -53,6 +55,7 @@ tomos_github_document_id: 85a9903e-c6bb-47e4-bf60-67ba7ee81560
 ### た
 ---
 - [代役](https://shiroe-rei.github.io/shiroe-shobou/nov_1101/)
+- [タクシードライバー、サンタを救う](https://shiroe-rei.github.io/shiroe-shobou/nov_1224/)
 
 ### ち
 ---
